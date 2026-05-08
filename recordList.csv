@@ -1,0 +1,11 @@
+sName,sJobNo,sCard,Date,Time,IN/OUT,ReadID,EventMainCode,EventSubCode,AttendanceStatus,SerialNo
+'Cristian Moreno,'1,'1034779378,2025-09-24,22:59:28,'IN,1,5, 38,undefined,10
+'Cristian Moreno,'1,'1034779378,2025-09-24,22:59:36,'IN,1,5, 38,undefined,13
+'Cristian Moreno,'1,'1034779378,2025-09-24,22:59:44,'IN,1,5, 38,undefined,17
+'Cristian Moreno,'1,'1034779378,2025-09-24,23:00:04,'IN,1,5, 38,undefined,20
+'Cristian Moreno,'1,'1034779378,2025-09-24,23:00:45,'IN,1,5, 38,undefined,26
+'Cristian Moreno,'1,'1034779378,2025-09-24,23:21:59,'IN,1,5, 38,undefined,45
+'Cristian Moreno,'1,'1034779378,2025-09-25,00:11:35,'IN,1,5, 38,undefined,49
+'Cristian Moreno,'1,'1034779378,2025-09-25,00:18:59,'IN,1,5, 38,undefined,58
+'Cristian Moreno,'1,'1034779378,2025-09-25,00:34:31,'IN,1,5, 38,undefined,63
+'NULL,','NULL,2025-09-25,00:18:55,'IN,1,5, 49,undefined,56

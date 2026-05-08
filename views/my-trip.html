@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Viaje - Ossa Travel</title>
+    
+</head>
+<body>
+    <!-- Header -->
+    <div class="header">
+        <div class="header-left">
+            <div class="back-button" onclick="goBack()">
+                <svg width="20" height="20" fill="white" viewBox="0 0 24 24">
+                    <path d="M20 11H7.83l5.59-5.59L12 4l-8 8 8 8 1.41-1.41L7.83 13H20v-2z"/>
+                </svg>
+            </div>
+            <div class="header-title">Mi Viaje</div>
+        </div>
+        <div class="header-actions">
+            <div class="action-button">
+                <svg width="20" height="20" fill="white" viewBox="0 0 24 24">
+                    <path d="M17 3H5c-1.11 0-2 .9-2 2v14c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2V7l-4-4zm-5 16c-1.66 0-3-1.34-3-3s1.34-3 3-3 3 1.34 3 3-1.34 3-3 3zm3-10H5V5h10v4z"/>
+                </svg>
+            </div>
+            <div class="action-button">
+                <svg width="20" height="20" fill="white" viewBox="0 0 24 24">
+                    <path d="M18 16.08c-.76 0-1.44.3-1.96.77L8.91 12.7c.05-.23.09-.46.09-.7s-.04-.47-.09-.7l7.05-4.11c.54.5 1.25.81 2.04.81 1.66 0 3-1.34 3-3s-1.34-3-3-3-3 1.34-3 3c0 .24.04.47.09.7L8.04 9.81C7.5 9.31 6.79 9 6 9c-1.66 0-3 1.34-3 3s1.34 3 3 3c.79 0 1.5-.31 2.04-.81l7.12 4.16c-.05.21-.08.43-.08.65 0 1.61 1.31 2.92 2.92 2.92 1.61 0 2.92-1.31 2.92-2.92s-1.31-2.92-2.92-2.92z"/>
+                </svg>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <div class="main-content">
+        <!-- Trip Overview -->
+        <div class="trip-overview">
+            <div class="trip-header">
+                <div>
+                    <div class="trip-destination">Toronto, Canadá 🇨🇦</div>
+                    <div class="trip-dates">15 Nov 2024 - 22 Nov 2024</div>
+                </div>
+                <button class="edit-button">Editar</button>
+            </div>
+            <div class="trip-stats">
+                <div class="stat-item">
+                    <div class="stat-value">7</div>
+                    <div class="stat-label">Días</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-value">12</div>
+                    <div class="stat-label">Actividades</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-value">5</div>
+                    <div class="stat-label">Ciudades</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-value">$2.5k</div>
+                    <div class="stat-label">Presupuesto</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Itinerary Tabs -->
+        <div class="itinerary-tabs">
+            <button class="tab-button active">Día 1</button>
+            <button class="tab-button">Día 2</button>
+            <button class="tab-button">Día 3</button>
+            <button class="tab-button">Día 4</button>
+            <button class="tab-button">Día 5</button>
+            <button class="tab-button">Día 6</button>
+            <button class="tab-button">Día 7</button>
+        </div>
+
+        <!-- Day Schedule -->
+        <div class="day-schedule">
+            <div class="day-header">
+                <div>
+                    <div class="day-title">Día 1 - Llegada y Centro</div>
+                    <div class="day-date">Viernes, 15 de Noviembre</div>
+                </div>
+            </div>
+
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-time">09:00 AM</div>
+                    <div class="timeline-content">
+                        <div class="timeline-title">✈️ Llegada al Aeropuerto</div>
+                        <div class="timeline-location">
+                            <svg width="12" height="12" fill="#666" viewBox="0 0 24 24">
+                                <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/>
+                            </svg>
+                            Toronto Pearson International
+                        </div>
+                        <div class="timeline-description">
+                            Recogida de equipaje y traslado al hotel
+                        </div>
+                        <div class="timeline-actions">
+                            <a href="#" class="timeline-action">
+                                <svg width="14" height="14" fill="currentColor" viewBox="0 0 24 24">
+                                    <path d="M9 11H7v2h2v-2zm4 0h-2v2h2v-2zm4 0h-2v2h2v-2zm2-7h-1V2h-2v2H8V2H6v2H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 16H5V9h14v11z"/>
+                                </svg>
+                                Ver detalles
+                            </a>
+                            <a href="#" class="timeline-action">
+                                <svg width="14" height="14" fill="currentColor" viewBox="0 0 24 24">
+                                    <path d="M21.71 11.29l-9-9c-.39-.39-1.02-.39-1.41 0l-9 9c-.39.39-.39 1.02 0 1.41l9 9c.39.39 1.02.39 1.41 0l9-9c.39-.38.39-1.01 0-1.41z"/>
+                                </svg>
+                                Mapa
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-time">11:00 AM</div>
+                    <div class="timeline-content">
+                        <div class="timeline-title">🏨 Check-in Hotel</div>
+                        <div class="timeline-location">
+                            <svg width="12" height="12" fill="#666" viewBox="0 0 24 24">
+                                <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/>
+                            </svg>
+                            Fairmont Royal York
+                        </div>
+                        <div class="timeline-description">
+                            Check-in y tiempo libre para descansar
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-time">02:00 PM</div>
+                    <div class="timeline-content">
+                        <div class="timeline-title">🗼 Visita CN Tower</div>
+                        <div class="timeline-location">
+                            <svg width="12" height="12" fill="#666" viewBox="0 0 24 24">
+                                <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/>
+                            </svg>
+                            290 Bremner Blvd
+                        </div>
+                        <div class="timeline-description">
+                            Subida a la torre más icónica de Toronto. Incluye EdgeWalk si el clima lo permite.
+                        </div>
+                        <div class="timeline-actions">
+                            <a href="#" class="timeline-action">
+                                <svg width="14" height="14" fill="currentColor" viewBox="0 0 24 24">
+                                    <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+                                </svg>
+                                Ticket comprado
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-time">05:30 PM</div>
+                    <div class="timeline-content">
+                        <div class="timeline-title">🌆 Harbourfront Centre</div>
+                        <div class="timeline-location">
+                            <svg width="12" height="12" fill="#666" viewBox="0 0 24 24">
+                                <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/>
+                            </svg>
+                            235 Queens Quay W
+                        </div>
+                        <div class="timeline-description">
+                            Paseo por el puerto al atardecer
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-time">07:30 PM</div>
+                    <div class="timeline-content">
+                        <div class="timeline-title">🍽️ Cena en Canoe</div>
+                        <div class="timeline-location">
+                            <svg width="12" height="12" fill="#666" viewBox="0 0 24 24">
+                                <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/>
+                            </svg>
+                            66 Wellington St W
+                        </div>
+                        <div class="timeline-description">
+                            Restaurante con vista panorámica de la ciudad. Reservación confirmada para 2 personas.
+                        </div>
+                        <div class="timeline-actions">
+                            <a href="#" class="timeline-action">
+                                <svg width="14" height="14" fill="currentColor" viewBox="0 0 24 24">
+                                    <path d="M11 9H9V2H7v7H5V2H3v7c0 2.12 1.66 3.84 3.75 3.97V22h2.5v-9.03C11.34 12.84 13 11.12 13 9V2h-2v7zm5-3v8h2.5v8H21V2c-2.76 0-5 2.24-5 4z"/>
+                                </svg>
+                                Ver menú
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Add Activity Button -->
+        <button class="add-activity">
+            <div class="add-icon">+</div>
+            Agregar Actividad
+        </button>
+
+        <!-- Travel Tips -->
+        <div class="tips-section">
+            <div class="tips-header">
+                <div class="tips-icon">💡</div>
+                <div class="tips-title">Consejos para hoy</div>
+            </div>
+            <ul class="tips-list">
+                <li>El clima estará fresco, lleva una chaqueta ligera</li>
+                <li>Compra el CityPASS para ahorrar en atracciones</li>
+                <li>El transporte público es eficiente, considera la tarjeta PRESTO</li>
+                <li>Las propinas son del 15-20% en restaurantes</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Floating Action Button -->
+ 
+
+    <!-- Bottom Navigation -->
+    <div class="bottom-nav">
+        <a href="#/home" class="nav-item"> <svg class="nav-icon" fill="currentColor" viewBox="0 0 24 24">
+        <path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/>
+    </svg>
+    <span class="nav-label">Home</span>
+</a>
+        </a>
+        <a href="#" class="nav-item active">
+            <svg class="nav-icon" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M14 2H6c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V8l-6-6zm4 18H6V4h7v5h5v11z"/>
+            </svg>
+            <span class="nav-label">Mi viaje</span>
+        </a>
+        <a href="#" class="nav-item">
+            <svg class="nav-icon" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M21 6h-2v9H6v2c0 .55.45 1 1 1h11l4 4V7c0-.55-.45-1-1-1zm-4 6V3c0-.55-.45-1-1-1H3c-.55 0-1 .45-1 1v14l4-4h10c.55 0 1-.45 1-1z"/>
+            </svg>
+            <span class="nav-label">Chat</span>
+        </a>
+        <div>
+        <a href="#" class="nav-item">
+            <a href="#/profile" class="nav-item"> <svg class="nav-icon" fill="currentColor" viewBox="0 0 24 24">
+        <path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/>
+    </svg>
+    <span class="nav-label">Perfil</span>
+   
+</a>
+    </div>
+
+    <script>
+        // Función para volver al index
+        function goBack() {
+            window.location.href = 'index.html';
+        }
+
+        // Cambiar entre días del itinerario
+        document.querySelectorAll('.tab-button').forEach(button => {
+            button.addEventListener('click', function() {
+                document.querySelectorAll('.tab-button').forEach(b => b.classList.remove('active'));
+                this.classList.add('active');
+                
+                // Aquí podrías cargar diferentes días del itinerario
+                console.log('Cambiando a:', this.textContent);
+            });
+        });
+
+        // Animaciones de entrada
+        document.addEventListener('DOMContentLoaded', function() {
+            const elements = document.querySelectorAll('.timeline-item');
+            elements.forEach((el, index) => {
+                el.style.opacity = '0';
+                el.style.transform = 'translateX(-20px)';
+                setTimeout(() => {
+                    el.style.transition = 'all 0.5s ease';
+                    el.style.opacity = '1';
+                    el.style.transform = 'translateX(0)';
+                }, index * 100);
+            });
+        });
+
+        // Navegación inferior
+        document.querySelectorAll('.nav-item').forEach(item => {
+            item.addEventListener('click', function(e) {
+                if (!this.href.includes('index.html')) {
+                    e.preventDefault();
+                    document.querySelectorAll('.nav-item').forEach(nav => nav.classList.remove('active'));
+                    this.classList.add('active');
+                }
+            });
+        });
+
+        // Floating Action Button
+        document.querySelector('.fab').addEventListener('click', function() {
+            console.log('Abriendo checklist del viaje...');
+            // Aquí podrías abrir un modal con la checklist
+        });
+
+        // Add Activity Button
+        document.querySelector('.add-activity').addEventListener('click', function() {
+            console.log('Agregando nueva actividad...');
+            // Aquí podrías abrir un formulario para agregar actividades
+        });
+    </script>
+</body>
+</html>

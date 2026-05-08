@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Perfil - Ossa Travel</title>
+   
+</head>
+<body>
+    <!-- Profile Header -->
+    <div class="profile-header">
+        <div class="header-top">
+            <div class="back-button" onclick="goBack()">
+                <svg width="20" height="20" fill="white" viewBox="0 0 24 24">
+                    <path d="M20 11H7.83l5.59-5.59L12 4l-8 8 8 8 1.41-1.41L7.83 13H20v-2z"/>
+                </svg>
+            </div>
+            <div class="header-title">Mi Perfil</div>
+            <div class="settings-button">
+                <svg width="20" height="20" fill="white" viewBox="0 0 24 24">
+                    <path d="M19.14,12.94c0.04-0.3,0.06-0.61,0.06-0.94c0-0.32-0.02-0.64-0.07-0.94l2.03-1.58c0.18-0.14,0.23-0.41,0.12-0.61 l-1.92-3.32c-0.12-0.22-0.37-0.29-0.59-0.22l-2.39,0.96c-0.5-0.38-1.03-0.7-1.62-0.94L14.4,2.81c-0.04-0.24-0.24-0.41-0.48-0.41 h-3.84c-0.24,0-0.43,0.17-0.47,0.41L9.25,5.35C8.66,5.59,8.12,5.92,7.63,6.29L5.24,5.33c-0.22-0.08-0.47,0-0.59,0.22L2.74,8.87 C2.62,9.08,2.66,9.34,2.86,9.48l2.03,1.58C4.84,11.36,4.8,11.69,4.8,12s0.02,0.64,0.07,0.94l-2.03,1.58 c-0.18,0.14-0.23,0.41-0.12,0.61l1.92,3.32c0.12,0.22,0.37,0.29,0.59,0.22l2.39-0.96c0.5,0.38,1.03,0.7,1.62,0.94l0.36,2.54 c0.05,0.24,0.24,0.41,0.48,0.41h3.84c0.24,0,0.44-0.17,0.47-0.41l0.36-2.54c0.59-0.24,1.13-0.56,1.62-0.94l2.39,0.96 c0.22,0.08,0.47,0,0.59-0.22l1.92-3.32c0.12-0.22,0.07-0.47-0.12-0.61L19.14,12.94z M12,15.6c-1.98,0-3.6-1.62-3.6-3.6 s1.62-3.6,3.6-3.6s3.6,1.62,3.6,3.6S13.98,15.6,12,15.6z"/>
+                </svg>
+            </div>
+        </div>
+    </div>
+
+    <!-- Profile Card -->
+    <div class="profile-card">
+        <div class="profile-info">
+            <div class="profile-avatar">
+                👤
+                <div class="camera-badge">
+                    <svg width="16" height="16" fill="white" viewBox="0 0 24 24">
+                        <path d="M12 15.2c1.74 0 3.15-1.41 3.15-3.15S13.74 8.9 12 8.9s-3.15 1.41-3.15 3.15S10.26 15.2 12 15.2zM9 2L7.17 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2h-3.17L15 2H9z"/>
+                    </svg>
+                </div>
+            </div>
+            <div class="profile-name"></div>
+            <div class="profile-email">demo@ossa.com</div>
+            <div class="profile-location">
+                <svg width="12" height="12" fill="#999" viewBox="0 0 24 24">
+                    <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/>
+                </svg>
+                Bogotá, Colombia
+            </div>
+            <div class="level-badge">🏆 Viajero Experto</div>
+        </div>
+
+        <div class="stats-grid">
+            <div class="stat-item">
+                <div class="stat-value">12</div>
+                <div class="stat-label">Viajes</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-value">28</div>
+                <div class="stat-label">Países</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-value">156</div>
+                <div class="stat-label">Lugares</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <div class="main-content">
+        <!-- Progress Section -->
+        <div class="progress-section">
+            <div class="progress-header">
+                <div class="progress-title">Viaje Actual - Toronto</div>
+                <div class="progress-percentage">75%</div>
+            </div>
+            <div class="progress-bar">
+                <div class="progress-fill"></div>
+            </div>
+            <div class="progress-info">5 de 7 días completados • 2 días restantes</div>
+        </div>
+
+        <!-- Premium Banner -->
+        <div class="premium-banner">
+            <div class="premium-content">
+                <div class="premium-title">¡Hazte Premium! ✨</div>
+                <div class="premium-subtitle">Desbloquea funciones exclusivas y descuentos</div>
+                <button class="premium-button">Ver beneficios</button>
+            </div>
+        </div>
+
+        <!-- Achievements -->
+        <div class="achievements-section">
+            <div class="achievements-header">
+                <h2 class="section-title">Mis Logros</h2>
+                <a href="#" class="see-all">Ver todos</a>
+            </div>
+            <div class="achievements-scroll">
+                <div class="achievement-card">
+                    <div class="achievement-icon">🌍</div>
+                    <div class="achievement-name">Explorador Global</div>
+                    <div class="achievement-date">Oct 2024</div>
+                </div>
+                <div class="achievement-card">
+                    <div class="achievement-icon">📸</div>
+                    <div class="achievement-name">Fotógrafo</div>
+                    <div class="achievement-date">Sep 2024</div>
+                </div>
+                <div class="achievement-card">
+                    <div class="achievement-icon">🍽️</div>
+                    <div class="achievement-name">Foodie</div>
+                    <div class="achievement-date">Ago 2024</div>
+                </div>
+                <div class="achievement-card">
+                    <div class="achievement-icon">⭐</div>
+                    <div class="achievement-name">Primera Clase</div>
+                    <div class="achievement-date">Jul 2024</div>
+                </div>
+                <div class="achievement-card">
+                    <div class="achievement-icon">🏖️</div>
+                    <div class="achievement-name">Playero</div>
+                    <div class="achievement-date">Jun 2024</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Menu Options -->
+        <div class="menu-section">
+            <div class="menu-title">Mi Cuenta</div>
+            
+            <div class="menu-item">
+                <div class="menu-icon blue">📋</div>
+                <div class="menu-content">
+                    <div class="menu-text">Mis Reservas</div>
+                    <div class="menu-subtext">Gestiona tus reservas activas</div>
+                </div>
+                <span class="menu-badge">3</span>
+                <svg class="menu-arrow" width="20" height="20" fill="currentColor" viewBox="0 0 24 24">
+                    <path d="M8.59 16.59L13.17 12 8.59 7.41 10 6l6 6-6 6z"/>
+                </svg>
+            </div>
+
+            <div class="menu-item">
+                <div class="menu-icon green">💳</div>
+                <div class="menu-content">
+                    <div class="menu-text">Métodos de Pago</div>
+                    <div class="menu-subtext">Tarjetas y billeteras digitales</div>
+                </div>
+                <svg class="menu-arrow" width="20" height="20" fill="currentColor" viewBox="0 0 24 24">
+                    <path d="M8.59 16.59L13.17 12 8.59 7.41 10 6l6 6-6 6z"/>
+                </svg>
+            </div>
+
+            <div class="menu-item">
+                <div class="menu-icon purple">📊</div>
+                <div class="menu-content">
+                    <div class="menu-text">Mis Estadísticas</div>
+                    <div class="menu-subtext">Resumen de tus viajes</div>
+                </div>
+                <svg class="menu-arrow" width="20" height="20" fill="currentColor" viewBox="0 0 24 24">
+                    <path d="M8.59 16.59L13.17 12 8.59 7.41 10 6l6 6-6 6z"/>
+                </svg>
+            </div>
+
+            <div class="menu-item">
+                <div class="menu-icon orange">🎁</div>
+                <div class="menu-content">
+                    <div class="menu-text">Recompensas</div>
+                    <div class="menu-subtext">1,250 puntos disponibles</div>
+                </div>
+                <svg class="menu-arrow" width="20" height="20" fill="currentColor" viewBox="0 0 24 24">
+                    <path d="M8.59 16.59L13.17 12 8.59 7.41 10 6l6 6-6 6z"/>
+                </svg>
+            </div>
+        </div>
+
+        <div class="menu-section">
+            <div class="menu-title">Preferencias</div>
+            
+            <div class="menu-item">
+                <div class="menu-icon blue">🔔</div>
+                <div class="menu-content">
+                    <div class="menu-text">Notificaciones</div>
+                    <div class="menu-subtext">Configura alertas y recordatorios</div>
+                </div>
+                <svg class="menu-arrow" width="20" height="20" fill="currentColor" viewBox="0 0 24 24">
+                    <path d="M8.59 16.59L13.17 12 8.59 7.41 10 6l6 6-6 6z"/>
+                </svg>
+            </div>
+
+            <div class="menu-item">
+                <div class="menu-icon green">🌐</div>
+                <div class="menu-content">
+                    <div class="menu-text">Idioma y Región</div>
+                    <div class="menu-subtext">Español (Colombia)</div>
+                </div>
+                <svg class="menu-arrow" width="20" height="20" fill="currentColor" viewBox="0 0 24 24">
+                    <path d="M8.59 16.59L13.17 12 8.59 7.41 10 6l6 6-6 6z"/>
+                </svg>
+            </div>
+
+            <div class="menu-item">
+                <div class="menu-icon purple">🔒</div>
+                <div class="menu-content">
+                    <div class="menu-text">Privacidad y Seguridad</div>
+                    <div class="menu-subtext">Gestiona tu información personal</div>
+                </div>
+                <svg class="menu-arrow" width="20" height="20" fill="currentColor" viewBox="0 0 24 24">
+                    <path d="M8.59 16.59L13.17 12 8.59 7.41 10 6l6 6-6 6z"/>
+                </svg>
+            </div>
+        </div>
+
+        <div class="menu-section">
+            <div class="menu-title">Soporte</div>
+            
+            <div class="menu-item">
+                <div class="menu-icon blue">❓</div>
+                <div class="menu-content">
+                    <div class="menu-text">Centro de Ayuda</div>
+                    <div class="menu-subtext">Preguntas frecuentes y guías</div>
+                </div>
+                <svg class="menu-arrow" width="20" height="20" fill="currentColor" viewBox="0 0 24 24">
+                    <path d="M8.59 16.59L13.17 12 8.59 7.41 10 6l6 6-6 6z"/>
+                </svg>
+            </div>
+
+            <div class="menu-item">
+                <div class="menu-icon green">📝</div>
+                <div class="menu-content">
+                    <div class="menu-text">Enviar Comentarios</div>
+                    <div class="menu-subtext">Ayúdanos a mejorar</div>
+                </div>
+                <svg class="menu-arrow" width="20" height="20" fill="currentColor" viewBox="0 0 24 24">
+                    <path d="M8.59 16.59L13.17 12 8.59 7.41 10 6l6 6-6 6z"/>
+                </svg>
+            </div>
+
+            <div class="menu-item">
+                <div class="menu-icon orange">📄</div>
+                <div class="menu-content">
+                    <div class="menu-text">Términos y Condiciones</div>
+                    <div class="menu-subtext">Políticas de la aplicación</div>
+                </div>
+                <svg class="menu-arrow" width="20" height="20" fill="currentColor" viewBox="0 0 24 24">
+                    <path d="M8.59 16.59L13.17 12 8.59 7.41 10 6l6 6-6 6z"/>
+                </svg>
+            </div>
+        </div>
+
+        <!-- Logout Button -->
+        <button class="logout-button" onclick="logout()">
+            Cerrar Sesión
+        </button>
+    </div>
+
+    <!-- Bottom Navigation -->
+    <div class="bottom-nav">
+        <a href="index.html" class="nav-item">
+            <svg class="nav-icon" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/>
+            </svg>
+            <span class="nav-label">Home</span>
+        </a>
+        <a href="mi-viaje.html" class="nav-item">
+            <svg class="nav-icon" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M14 2H6c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V8l-6-6zm4 18H6V4h7v5h5v11z"/>
+            </svg>
+            <span class="nav-label">Mi viaje</span>
+        </a>
+        <a href="chat.html" class="nav-item">
+            <svg class="nav-icon" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M21 6h-2v9H6v2c0 .55.45 1 1 1h11l4 4V7c0-.55-.45-1-1-1zm-4 6V3c0-.55-.45-1-1-1H3c-.55 0-1 .45-1 1v14l4-4h10c.55 0 1-.45 1-1z"/>
+            </svg>
+            <span class="nav-label">Chat</span>
+        </a>
+        <a href="#" class="nav-item active">
+            <svg class="nav-icon" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/>
+            </svg>
+            <span class="nav-label">Perfil</span>
+        </a>
+    </div>
+
+    <script>
+        // Función para volver
+        function goBack() {
+            window.location.href = 'index.html';
+        }
+
+        // Función de logout
+        function logout() {
+            if (confirm('¿Estás seguro de que deseas cerrar sesión?')) {
+                // Aquí podrías limpiar el localStorage o sessionStorage
+                console.log('Cerrando sesión...');
+                // Redirigir al login
+                window.location.href = 'login.html';
+            }
+        }
+
+        // Animaciones al cargar
+        document.addEventListener('DOMContentLoaded', function() {
+            // Animar elementos del perfil
+            const profileElements = [
+                '.profile-avatar',
+                '.profile-name',
+                '.level-badge',
+                '.stats-grid',
+                '.progress-section',
+                '.premium-banner',
+                '.achievements-section',
+                '.menu-section'
+            ];
+
+            profileElements.forEach((selector, index) => {
+                const element = document.querySelector(selector);
+                if (element) {
+                    element.style.opacity = '0';
+                    element.style.transform = 'translateY(20px)';
+                    setTimeout(() => {
+                        element.style.transition = 'all 0.5s ease';
+                        element.style.opacity = '1';
+                        element.style.transform = 'translateY(0)';
+                    }, index * 100);
+                }
+            });
+
+            // Animar la barra de progreso
+            setTimeout(() => {
+                const progressFill = document.querySelector('.progress-fill');
+                if (progressFill) {
+                    progressFill.style.width = '75%';
+                }
+            }, 800);
+
+            // Animar logros con efecto de cascada
+            const achievements = document.querySelectorAll('.achievement-card');
+            achievements.forEach((card, index) => {
+                card.style.opacity = '0';
+                card.style.transform = 'translateY(20px)';
+                setTimeout(() => {
+                    card.style.transition = 'all 0.5s ease';
+                    card.style.opacity = '1';
+                    card.style.transform = 'translateY(0)';
+                }, 1000 + (index * 100));
+            });
+        });
+
+        // Click en elementos del menú
+        document.querySelectorAll('.menu-item').forEach(item => {
+            item.addEventListener('click', function() {
+                const menuText = this.querySelector('.menu-text').textContent;
+                console.log('Navegando a:', menuText);
+                
+                // Aquí podrías agregar navegación real o modales
+                switch(menuText) {
+                    case 'Mis Reservas':
+                        console.log('Abriendo reservas...');
+                        break;
+                    case 'Métodos de Pago':
+                        console.log('Abriendo métodos de pago...');
+                        break;
+                    case 'Mis Estadísticas':
+                        console.log('Mostrando estadísticas...');
+                        break;
+                    case 'Recompensas':
+                        console.log('Mostrando recompensas...');
+                        break;
+                    case 'Notificaciones':
+                        console.log('Configuración de notificaciones...');
+                        break;
+                    case 'Idioma y Región':
+                        console.log('Configuración de idioma...');
+                        break;
+                    case 'Privacidad y Seguridad':
+                        console.log('Configuración de privacidad...');
+                        break;
+                    case 'Centro de Ayuda':
+                        console.log('Abriendo centro de ayuda...');
+                        break;
+                    case 'Enviar Comentarios':
+                        console.log('Formulario de comentarios...');
+                        break;
+                    case 'Términos y Condiciones':
+                        console.log('Mostrando términos...');
+                        break;
+                }
+            });
+        });
+
+        // Click en la cámara para cambiar foto
+        document.querySelector('.camera-badge').addEventListener('click', function() {
+            console.log('Cambiar foto de perfil...');
+            // Aquí podrías abrir un selector de archivos
+            const input = document.createElement('input');
+            input.type = 'file';
+            input.accept = 'image/*';
+            input.onchange = function(e) {
+                const file = e.target.files[0];
+                if (file) {
+                    console.log('Archivo seleccionado:', file.name);
+                    // Aquí procesarías la imagen
+                }
+            };
+            input.click();
+        });
+
+        // Click en premium banner
+        document.querySelector('.premium-button').addEventListener('click', function() {
+            console.log('Mostrando planes premium...');
+            alert('¡Próximamente! Planes Premium con descuentos exclusivos, acceso prioritario y mucho más.');
+        });
+
+        // Click en ver todos los logros
+        document.querySelector('.see-all').addEventListener('click', function(e) {
+            e.preventDefault();
+            console.log('Mostrando todos los logros...');
+        });
+
+        // Navegación inferior
+        document.querySelectorAll('.nav-item').forEach(item => {
+            item.addEventListener('click', function(e) {
+                if (!this.href || this.href === '#') {
+                    e.preventDefault();
+                    document.querySelectorAll('.nav-item').forEach(nav => nav.classList.remove('active'));
+                    this.classList.add('active');
+                }
+            });
+        });
+
+        // Simular contador de puntos
+        let points = 1250;
+        setInterval(() => {
+            points += Math.floor(Math.random() * 5);
+            const rewardsItem = document.querySelector('.menu-item .menu-subtext');
+            if (rewardsItem && rewardsItem.textContent.includes('puntos')) {
+                rewardsItem.textContent = `${points.toLocaleString()} puntos disponibles`;
+            }
+        }, 30000); // Actualizar cada 30 segundos
+
+        // Efecto parallax en el header al hacer scroll (si hay scroll)
+        let lastScrollTop = 0;
+        window.addEventListener('scroll', function() {
+            const scrollTop = window.pageYOffset || document.documentElement.scrollTop;
+            const header = document.querySelector('.profile-header');
+            
+            if (scrollTop > lastScrollTop && scrollTop > 50) {
+                // Scrolling down
+                header.style.transform = `translateY(-${Math.min(scrollTop * 0.3, 50)}px)`;
+            } else {
+                // Scrolling up
+                header.style.transform = 'translateY(0)';
+            }
+            
+            lastScrollTop = scrollTop <= 0 ? 0 : scrollTop;
+        });
+    </script>
+</body>
+</html>

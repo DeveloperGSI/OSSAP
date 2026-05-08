@@ -1,0 +1,99 @@
+<div class="main-content-wallet">
+
+    <div id="wallet-main-view">
+        <div class="flex justify-between items-center mb-6">
+            <h2 class="text-2xl font-bold text-gray-800">Billetera de Viaje</h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+            <button data-category="flights" class="category-card">
+                <div class="category-header bg-blue-500">
+                    <span class="category-icon">✈️</span>
+                    <span class="category-count">1</span>
+                </div>
+                <div class="category-body">
+                    <span class="font-semibold text-gray-800">Pases de Abordar</span>
+                    <span class="chevron-icon">›</span>
+                </div>
+            </button>
+            <button data-category="hotels" class="category-card">
+                <div class="category-header bg-purple-500">
+                    <span class="category-icon">🏨</span>
+                    <span class="category-count">1</span>
+                </div>
+                <div class="category-body">
+                    <span class="font-semibold text-gray-800">Reservas de Hotel</span>
+                    <span class="chevron-icon">›</span>
+                </div>
+            </button>
+            <button data-category="tickets" class="category-card">
+                <div class="category-header bg-green-500">
+                    <span class="category-icon">🎟️</span>
+                    <span class="category-count">1</span>
+                </div>
+                <div class="category-body">
+                    <span class="font-semibold text-gray-800">Tickets y Entradas</span>
+                    <span class="chevron-icon">›</span>
+                </div>
+            </button>
+            <button data-category="documents" class="category-card">
+                <div class="category-header bg-orange-500">
+                    <span class="category-icon">📄</span>
+                    <span class="category-count">3</span>
+                </div>
+                <div class="category-body">
+                    <span class="font-semibold text-gray-800">Documentos</span>
+                    <span class="chevron-icon">›</span>
+                </div>
+            </button>
+        </div>
+    </div>
+
+    <div id="wallet-detail-view" style="display: none;">
+        <button id="back-to-wallet" class="mb-4 flex items-center gap-2 text-gray-600">
+            <span class="chevron-icon rotate-180">‹</span> Volver
+        </button>
+        <h2 id="detail-title" class="text-2xl font-bold text-gray-800 mb-6"></h2>
+        <div id="detail-content">
+            </div>
+    </div>
+</div>
+</div>
+</div>
+
+<nav class="bottom-nav">
+    <div class="nav-items">
+        <a href="#/home" class="nav-item">
+            <div class="active-indicator" style="color: #FF6B35;"></div>
+            <div class="nav-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="white"><path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/></svg>
+            </div>
+            <span class="nav-label">Home</span>
+        </a>
+
+        <a href="#/my-trip" class="nav-item">
+            <div class="active-indicator" style="color: #2196F3;"></div>
+            <div class="nav-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="white"><path d="M14 2H6c-1.1 0-1.99.9-1.99 2L4 20c0 1.1.89 2 1.99 2H18c1.1 0 2-.9 2-2V8l-6-6zm2 16H8v-2h8v2zm0-4H8v-2h8v2zm-3-5V3.5L18.5 9H13z"/></svg>
+            </div>
+            <span class="nav-label">Mi Viaje</span>
+        </a>
+
+        <a href="#/chat" class="nav-item">
+            <div class="active-indicator" style="color: #43A047;"></div>
+            <div class="nav-icon">
+                <div class="notification-badge">3</div>
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="white"><path d="M20 2H4c-1.1 0-1.99.9-1.99 2L2 22l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zM6 9h12v2H6V9zm8 5H6v-2h8v2zm4-6H6V6h12v2z"/></svg>
+            </div>
+            <span class="nav-label">Chat</span>
+        </a>
+
+        <a href="#/profile" class="nav-item">
+            <div class="active-indicator" style="color: #8E24AA;"></div>
+            <div class="nav-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="white"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg>
+            </div>
+            <span class="nav-label">Perfil</span>
+        </a>
+    </div>
+</nav>

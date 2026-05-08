@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Asistencia Médica</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @keyframes slideIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        .animate-slide-in {
+            animation: slideIn 0.3s ease-out;
+        }
+    </style>
+</head>
+<body class="bg-gradient-to-br from-blue-50 to-indigo-50">
+    <div class="min-h-screen p-4">
+        <div class="max-w-4xl mx-auto">
+            <!-- Header con información de póliza -->
+            <div class="bg-gradient-to-r from-blue-600 to-indigo-600 rounded-2xl shadow-xl p-6 mb-6 text-white animate-slide-in">
+                <div class="flex items-start justify-between mb-4">
+                    <div>
+                        <div class="flex items-center gap-2 mb-2">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                            </svg>
+                            <h1 class="text-2xl font-bold">Asistencia Médica</h1>
+                        </div>
+                        <p class="text-blue-100 text-sm">Seguros Global Travel</p>
+                    </div>
+                    <div class="bg-white/20 backdrop-blur-sm rounded-lg px-3 py-1">
+                        <p class="text-xs">Activa</p>
+                    </div>
+                </div>
+                
+                <div class="bg-white/10 backdrop-blur-sm rounded-xl p-4 space-y-2">
+                    <div class="flex justify-between items-center">
+                        <span class="text-sm text-blue-100">Número de Póliza</span>
+                        <span class="font-mono font-bold">POL-2025-123456</span>
+                    </div>
+                    <div class="flex justify-between items-center">
+                        <span class="text-sm text-blue-100">Asegurado</span>
+                        <span class="font-semibold">Juan Pérez García</span>
+                    </div>
+                    <div class="flex justify-between items-center">
+                        <span class="text-sm text-blue-100">Vigencia</span>
+                        <span class="font-semibold text-sm">2025-10-01 - 2025-12-31</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Números de Emergencia -->
+            <div class="mb-6 animate-slide-in" style="animation-delay: 0.1s;">
+                <div class="flex items-center gap-2 mb-4">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-red-500">
+                        <circle cx="12" cy="12" r="10"></circle>
+                        <line x1="12" y1="8" x2="12" y2="12"></line>
+                        <line x1="12" y1="16" x2="12.01" y2="16"></line>
+                    </svg>
+                    <h2 class="text-xl font-bold text-gray-800">Contactos de Emergencia</h2>
+                </div>
+                
+                <div class="space-y-3">
+                    <!-- Contacto 1 -->
+                    <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-lg transition">
+                        <div class="flex items-center p-4">
+                            <div class="bg-red-500 rounded-xl p-3 mr-4">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-white">
+                                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                                </svg>
+                            </div>
+                            
+                            <div class="flex-1">
+                                <h3 class="font-semibold text-gray-800">Línea de Emergencia 24/7</h3>
+                                <p class="text-sm text-gray-500">Asistencia médica inmediata</p>
+                            </div>
+                            
+                            <div class="flex gap-2">
+                                <button onclick="copyToClipboard('+1-800-911-HELP', this)" class="p-2 hover:bg-gray-100 rounded-lg transition">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-gray-600">
+                                        <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                                        <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                                    </svg>
+                                </button>
+                                <a href="tel:+18009114357" class="bg-red-500 text-white px-4 py-2 rounded-lg font-semibold hover:opacity-90 transition flex items-center gap-2">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                                    </svg>
+                                    Llamar
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Contacto 2 -->
+                    <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-lg transition">
+                        <div class="flex items-center p-4">
+                            <div class="bg-green-500 rounded-xl p-3 mr-4">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-white">
+                                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                                </svg>
+                            </div>
+                            
+                            <div class="flex-1">
+                                <h3 class="font-semibold text-gray-800">WhatsApp Asistencia</h3>
+                                <p class="text-sm text-gray-500">Chat directo con médicos</p>
+                            </div>
+                            
+                            <div class="flex gap-2">
+                                <button onclick="copyToClipboard('+1-800-911-9453', this)" class="p-2 hover:bg-gray-100 rounded-lg transition">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-gray-600">
+                                        <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                                        <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                                    </svg>
+                                </button>
+                                <a href="https://wa.me/18009119453" class="bg-green-500 text-white px-4 py-2 rounded-lg font-semibold hover:opacity-90 transition flex items-center gap-2">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                                    </svg>
+                                    Llamar
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Contacto 3 -->
+                    <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-lg transition">
+                        <div class="flex items-center p-4">
+                            <div class="bg-blue-500 rounded-xl p-3 mr-4">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-white">
+                                    <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                                    <polyline points="14 2 14 8 20 8"></polyline>
+                                    <line x1="16" y1="17" x2="8" y2="17"></line>
+                                    <polyline points="10 9 9 9 8 9"></polyline>
+                                </svg>
+                            </div>
+                            <div class="text-left">
+                                <h3 class="font-semibold text-gray-800">Solicitar Reembolso</h3>
+                                <p class="text-sm text-gray-500">Cargar facturas médicas</p>
+                            </div>
+                        </div>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-gray-400 group-hover:text-gray-600 group-hover:translate-x-1 transition-all">
+                            <polyline points="9 18 15 12 9 6"></polyline>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Información Importante -->
+            <div class="bg-amber-50 border-l-4 border-amber-500 rounded-r-xl p-4 mb-6 animate-slide-in" style="animation-delay: 0.4s;">
+                <div class="flex gap-3">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-amber-600 flex-shrink-0">
+                        <circle cx="12" cy="12" r="10"></circle>
+                        <line x1="12" y1="8" x2="12" y2="12"></line>
+                        <line x1="12" y1="16" x2="12.01" y2="16"></line>
+                    </svg>
+                    <div>
+                        <h3 class="font-semibold text-amber-900 mb-2">Importante</h3>
+                        <ul class="text-sm text-amber-800 space-y-1">
+                            <li>• Contacta a tu aseguradora ANTES de recibir atención médica no urgente</li>
+                            <li>• Guarda todos los recibos y documentos médicos para reembolsos</li>
+                            <li>• En emergencias, busca atención inmediata y notifica después</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Footer con Botón de Descarga -->
+            <div class="text-center animate-slide-in" style="animation-delay: 0.5s;">
+                <button class="bg-gradient-to-r from-blue-600 to-indigo-600 text-white px-6 py-3 rounded-xl font-semibold hover:from-blue-700 hover:to-indigo-700 transition shadow-lg flex items-center gap-2 mx-auto">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                        <polyline points="14 2 14 8 20 8"></polyline>
+                        <line x1="16" y1="13" x2="8" y2="13"></line>
+                        <line x1="16" y1="17" x2="8" y2="17"></line>
+                        <polyline points="10 9 9 9 8 9"></polyline>
+                    </svg>
+                    Descargar Póliza (PDF)
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function copyToClipboard(text, button) {
+            navigator.clipboard.writeText(text).then(function() {
+                // Cambiar icono temporalmente
+                const svg = button.querySelector('svg');
+                const originalSVG = svg.innerHTML;
+                
+                // Icono de check
+                svg.innerHTML = '<polyline points="20 6 9 17 4 12"></polyline>';
+                svg.classList.add('text-green-500');
+                svg.classList.remove('text-gray-600');
+                
+                // Restaurar después de 2 segundos
+                setTimeout(function() {
+                    svg.innerHTML = originalSVG;
+                    svg.classList.remove('text-green-500');
+                    svg.classList.add('text-gray-600');
+                }, 2000);
+            });
+        }
+    </script>
+</body>
+</html>1="13" x2="8" y2="13"></line>
+                                    <line x1="16" y1="17" x2="8" y2="17"></line>
+                                    <polyline points="10 9 9 9 8 9"></polyline>
+                                </svg>
+                            </div>
+                            
+                            <div class="flex-1">
+                                <h3 class="font-semibold text-gray-800">Reembolsos y Consultas</h3>
+                                <p class="text-sm text-gray-500">Horario: Lun-Vie 8am-6pm</p>
+                            </div>
+                            
+                            <div class="flex gap-2">
+                                <button onclick="copyToClipboard('+1-800-CLAIMS', this)" class="p-2 hover:bg-gray-100 rounded-lg transition">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-gray-600">
+                                        <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                                        <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                                    </svg>
+                                </button>
+                                <a href="tel:+18002524467" class="bg-blue-500 text-white px-4 py-2 rounded-lg font-semibold hover:opacity-90 transition flex items-center gap-2">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                                    </svg>
+                                    Llamar
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Cobertura -->
+            <div class="mb-6 animate-slide-in" style="animation-delay: 0.2s;">
+                <h2 class="text-xl font-bold text-gray-800 mb-4 flex items-center gap-2">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-blue-600">
+                        <path d="M11 2a2 2 0 0 0-2 2v5H4a2 2 0 0 0-2 2v2c0 1.1.9 2 2 2h5v5c0 1.1.9 2 2 2h2a2 2 0 0 0 2-2v-5h5a2 2 0 0 0 2-2v-2a2 2 0 0 0-2-2h-5V4a2 2 0 0 0-2-2h-2z"></path>
+                    </svg>
+                    Tu Cobertura
+                </h2>
+                
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                    <!-- Item 1 -->
+                    <div class="bg-white rounded-xl shadow-md p-5 hover:shadow-lg transition">
+                        <div class="flex items-start gap-4">
+                            <div class="bg-blue-100 rounded-lg p-3">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-blue-600">
+                                    <path d="M2 20h2c.5-1.5 2-2 4-2s3.5.5 4 2h10"></path>
+                                    <path d="M2 16h2c.5-1.5 2-2 4-2s3.5.5 4 2h10"></path>
+                                    <path d="M8 22v-6.5c0-.5.5-1.5 2-1.5s2 1 2 1.5V22"></path>
+                                </svg>
+                            </div>
+                            <div class="flex-1">
+                                <h3 class="font-semibold text-gray-800 mb-1">Gastos Médicos</h3>
+                                <p class="text-2xl font-bold text-blue-600 mb-1">$100,000 USD</p>
+                                <p class="text-sm text-gray-500">Hospitalización y cirugías</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Item 2 -->
+                    <div class="bg-white rounded-xl shadow-md p-5 hover:shadow-lg transition">
+                        <div class="flex items-start gap-4">
+                            <div class="bg-blue-100 rounded-lg p-3">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-blue-600">
+                                    <circle cx="7" cy="7" r="5"></circle>
+                                    <circle cx="17" cy="17" r="5"></circle>
+                                    <path d="M12 17h10"></path>
+                                    <path d="m3.46 10.54 7.08-7.08"></path>
+                                </svg>
+                            </div>
+                            <div class="flex-1">
+                                <h3 class="font-semibold text-gray-800 mb-1">Medicamentos</h3>
+                                <p class="text-2xl font-bold text-blue-600 mb-1">$5,000 USD</p>
+                                <p class="text-sm text-gray-500">Recetas y tratamientos</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Item 3 -->
+                    <div class="bg-white rounded-xl shadow-md p-5 hover:shadow-lg transition">
+                        <div class="flex items-start gap-4">
+                            <div class="bg-blue-100 rounded-lg p-3">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-blue-600">
+                                    <circle cx="12" cy="12" r="10"></circle>
+                                    <line x1="2" y1="12" x2="22" y2="12"></line>
+                                    <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+                                </svg>
+                            </div>
+                            <div class="flex-1">
+                                <h3 class="font-semibold text-gray-800 mb-1">Repatriación</h3>
+                                <p class="text-2xl font-bold text-blue-600 mb-1">Ilimitado</p>
+                                <p class="text-sm text-gray-500">Traslado de emergencia</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Item 4 -->
+                    <div class="bg-white rounded-xl shadow-md p-5 hover:shadow-lg transition">
+                        <div class="flex items-start gap-4">
+                            <div class="bg-blue-100 rounded-lg p-3">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-blue-600">
+                                    <path d="M20.42 4.58a5.4 5.4 0 0 0-7.65 0l-.77.78-.77-.78a5.4 5.4 0 0 0-7.65 0C1.46 6.7 1.33 10.28 4 13l8 8 8-8c2.67-2.72 2.54-6.3.42-8.42z"></path>
+                                </svg>
+                            </div>
+                            <div class="flex-1">
+                                <h3 class="font-semibold text-gray-800 mb-1">Asistencia Dental</h3>
+                                <p class="text-2xl font-bold text-blue-600 mb-1">$1,500 USD</p>
+                                <p class="text-sm text-gray-500">Emergencias dentales</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <button class="w-full mt-4 bg-white border-2 border-blue-600 text-blue-600 py-3 rounded-xl font-semibold hover:bg-blue-50 transition flex items-center justify-center gap-2">
+                    Ver Cobertura Completa
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <polyline points="9 18 15 12 9 6"></polyline>
+                    </svg>
+                </button>
+            </div>
+
+            <!-- Acciones Rápidas -->
+            <div class="mb-6 animate-slide-in" style="animation-delay: 0.3s;">
+                <h2 class="text-xl font-bold text-gray-800 mb-4">Acciones Rápidas</h2>
+                
+                <div class="grid grid-cols-1 gap-3">
+                    <!-- Acción 1 -->
+                    <button class="bg-white rounded-xl shadow-md p-4 hover:shadow-lg transition flex items-center justify-between group">
+                        <div class="flex items-center gap-4">
+                            <div class="bg-purple-500 rounded-lg p-3">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-white">
+                                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                    <circle cx="12" cy="10" r="3"></circle>
+                                </svg>
+                            </div>
+                            <div class="text-left">
+                                <h3 class="font-semibold text-gray-800">Buscar Hospital</h3>
+                                <p class="text-sm text-gray-500">Red de clínicas cercanas</p>
+                            </div>
+                        </div>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-gray-400 group-hover:text-gray-600 group-hover:translate-x-1 transition-all">
+                            <polyline points="9 18 15 12 9 6"></polyline>
+                        </svg>
+                    </button>
+
+                    <!-- Acción 2 -->
+                    <button class="bg-white rounded-xl shadow-md p-4 hover:shadow-lg transition flex items-center justify-between group">
+                        <div class="flex items-center gap-4">
+                            <div class="bg-blue-500 rounded-lg p-3">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-white">
+                                    <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                                    <polyline points="14 2 14 8 20 8"></polyline>
+                                    <line x1="16" y1="13" x2="8" y2="13"></line>
+                                    <line x1="16" y1="17" x2="8" y2="17"></line>
+                                    <polyline points="10 9 9 9 8 9"></polyline>
+                                </svg>
+                            </div>
+                            <div class="text-left">
+                                <h3 class="font-semibold text-gray-800">Historial Médico</h3>
+                                <p class="text-sm text-gray-500">Mis consultas y tratamientos</p>
+                            </div>
+                        </div>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-gray-400 group-hover:text-gray-600 group-hover:translate-x-1 transition-all">
+                            <polyline points="9 18 15 12 9 6"></polyline>
+                        </svg>
+                    </button>
+
+                    <!-- Acción 3 -->
+                    <button class="bg-white rounded-xl shadow-md p-4 hover:shadow-lg transition flex items-center justify-between group">
+                        <div class="flex items-center gap-4">
+                            <div class="bg-green-500 rounded-lg p-3">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-white">
+                                    <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                                    <polyline points="14 2 14 8 20 8"></polyline>
+                                    <line x1="16" y1="13" x2="8" y2="13"></line>
+                                    <line x1="16" y

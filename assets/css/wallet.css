@@ -1,0 +1,110 @@
+/* assets/css/wallet.css */
+.main-content-wallet { padding: 20px; padding-bottom: 80px; }
+.text-2xl { font-size: 1.5rem; }
+.font-bold { font-weight: 700; }
+.text-gray-800 { color: #2d3748; }
+.mb-6 { margin-bottom: 1.5rem; }
+.grid { display: grid; }
+.grid-cols-1 { grid-template-columns: repeat(1, minmax(0, 1fr)); }
+.gap-4 { gap: 1rem; }
+
+@media (min-width: 768px) {
+    .md\:grid-cols-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+/* Estilos de las tarjetas de categoría */
+.category-card {
+    background: white; border-radius: 1rem; box-shadow: 0 4px 6px -1px rgba(0,0,0,0.1);
+    transition: all 0.3s ease; overflow: hidden; width: 100%; border: none; cursor: pointer; text-align: left;
+}
+.category-card:hover { transform: translateY(-5px); box-shadow: 0 10px 15px -3px rgba(0,0,0,0.1); }
+.category-header {
+    height: 8rem; display: flex; align-items: center; justify-content: center; position: relative;
+}
+.category-icon { font-size: 4rem; color: white; opacity: 0.9; }
+.category-count {
+    position: absolute; top: 1rem; right: 1rem; background: white; color: #2d3748;
+    font-weight: 700; border-radius: 9999px; width: 2rem; height: 2rem;
+    display: flex; align-items: center; justify-content: center; font-size: 0.875rem;
+}
+.category-body { padding: 1rem; display: flex; align-items: center; justify-content: space-between; }
+.chevron-icon { font-size: 1.5rem; color: #a0aec0; transition: all 0.3s ease; }
+.category-card:hover .chevron-icon { color: #4a5568; transform: translateX(4px); }
+
+/* Colores de fondo */
+.bg-blue-500 { background-color: #4299e1; }
+.bg-purple-500 { background-color: #9f7aea; }
+.bg-green-500 { background-color: #48bb78; }
+.bg-orange-500 { background-color: #ed8936; }
+
+/* Estilos de la vista de detalle */
+#back-to-wallet { background: none; border: none; cursor: pointer; font-size: 1rem; }
+#back-to-wallet .chevron-icon { transform: rotate(180deg); }
+
+/* Estilos de las tarjetas de detalle (vuelo, hotel, etc.) */
+.detail-card {
+    background: white; border-radius: 0.75rem; box-shadow: 0 4px 6px -1px rgba(0,0,0,0.1);
+    padding: 1.5rem; margin-bottom: 1rem;
+}
+/* ... (puedes añadir aquí estilos más detallados para las tarjetas de vuelo, hotel, etc. si lo necesitas) ... */
+/* assets/css/wallet.css */
+
+/* ... tus estilos existentes ... */
+
+
+/* ======================================================= */
+/* ===== ESTILOS PARA LAS TARJETAS DE DETALLE (NUEVO) ===== */
+/* ======================================================= */
+
+/* Estilo base para todas las tarjetas de detalle */
+.detail-card {
+    background-color: white;
+    border-radius: 0.75rem; /* rounded-xl */
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05); /* shadow-lg */
+    padding: 1.5rem; /* p-6 */
+    margin-bottom: 1rem; /* mb-4 */
+}
+
+/* Tarjeta de Vuelo */
+.flight-card-header { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 1rem; }
+.flight-card-header .flight-number { font-size: 1.5rem; font-weight: 700; color: #2d3748; }
+.flight-card-header .airline { font-size: 0.875rem; color: #718096; }
+.flight-card-header .qr-placeholder { width: 4rem; height: 4rem; background-color: #e2e8f0; border-radius: 0.5rem; display: flex; align-items: center; justify-content: center; font-size: 2rem; }
+.flight-path { display: flex; align-items: center; justify-content: space-between; margin-bottom: 1rem; }
+.flight-path .airport { font-size: 1.875rem; font-weight: 700; color: #2d3748; text-align: center; }
+.flight-path .airport-label { font-size: 0.75rem; color: #718096; }
+.flight-path .path-line { flex: 1; margin: 0 1rem; border-top: 2px dashed #cbd5e0; position: relative; }
+.flight-path .path-icon { position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); background-color: white; padding: 0 5px; font-size: 1.25rem; color: #4299e1; }
+.flight-details-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; padding-top: 1rem; border-top: 1px solid #e2e8f0; }
+.flight-details-grid .detail-item .label { font-size: 0.75rem; color: #718096; }
+.flight-details-grid .detail-item .value { font-weight: 600; font-size: 0.875rem; }
+
+/* Tarjeta de Hotel */
+.hotel-card-header { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 1rem; }
+.hotel-card-header .hotel-name { font-size: 1.25rem; font-weight: 700; color: #2d3748; margin-bottom: 0.5rem; }
+.hotel-card-header .hotel-address { font-size: 0.875rem; color: #4a5568; display: flex; align-items: flex-start; gap: 0.5rem; }
+.hotel-card-header .map-button { padding: 0.5rem; background-color: #e9d8fd; border-radius: 0.5rem; border: none; cursor: pointer; }
+.hotel-dates { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1rem; margin-bottom: 1rem; }
+.hotel-dates .date-box { background-color: #f7fafc; border-radius: 0.5rem; padding: 0.75rem; }
+.hotel-dates .date-box .label { font-size: 0.75rem; color: #718096; margin-bottom: 0.25rem; }
+.hotel-dates .date-box .value { font-weight: 600; font-size: 0.875rem; }
+.hotel-confirmation { padding-top: 1rem; border-top: 1px solid #e2e8f0; }
+.hotel-confirmation .label { font-size: 0.75rem; color: #718096; margin-bottom: 0.25rem; }
+.hotel-confirmation .value { font-size: 1.125rem; font-weight: 700; color: #805ad5; }
+
+/* Sección de Documentos */
+.upload-button {
+    width: 100%; background-color: #ed8936; color: white; padding: 1rem 0;
+    border-radius: 0.75rem; font-weight: 600; border: none; cursor: pointer;
+    display: flex; align-items: center; justify-content: center; gap: 0.5rem; margin-bottom: 1rem;
+}
+.document-card {
+    background: white; border-radius: 0.75rem; box-shadow: 0 1px 3px 0 rgba(0,0,0,0.1);
+    padding: 1rem; margin-bottom: 0.75rem; display: flex; align-items: flex-start; gap: 1rem;
+}
+.document-icon-container { background-color: #feebc8; border-radius: 0.5rem; padding: 0.75rem; }
+.document-details { flex: 1; min-width: 0; }
+.document-name { font-weight: 600; color: #2d3748; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.document-meta { display: flex; align-items: center; gap: 0.75rem; font-size: 0.875rem; color: #718096; }
+.document-actions { display: flex; gap: 0.5rem; }
+.document-actions button { background: none; border: none; cursor: pointer; padding: 0.5rem; border-radius: 0.5rem; }

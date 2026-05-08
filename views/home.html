@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ossa Travel App</title>
+    <link rel="icon" type="image/jpeg" href="img/Logo Ossa2.png">
+    
+</head>
+<body>
+    <!-- Header -->
+    <div class="header">
+        <div class="header-top">
+            <div class="ossa-logo">
+                <img src="/assets/img/logo.png" alt="Ossa Logo">
+            </div>
+            <div class="search-container">
+                <input type="text" class="search-bar" placeholder="Search here">
+                <div class="search-icon"></div>
+            </div>
+        </div>
+   
+        <div class="location-info">
+            <svg class="location-icon" fill="white" viewBox="0 0 24 24">
+                <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/>
+            </svg>
+            <span class="location-text">Toronto, Canada</span>
+        </div>
+        
+        <div class="welcome-text">¡Bienvenido!</div>
+        <div class="subtitle">Turismo del usuario</div>
+    </div>
+
+    <!-- Main Content -->
+    <div class="main-content">
+        <!-- Experiencia día a día -->
+        <div class="section">
+            <div class="section-header">
+                <h2 class="section-title">Experiencia día a día</h2>
+                <svg class="menu-icon" fill="#333" viewBox="0 0 24 24">
+                    <path d="M3 18h18v-2H3v2zm0-5h18v-2H3v2zm0-7v2h18V6H3z"/>
+                </svg>
+            </div>
+            
+            <div class="experience-grid">
+
+<a href="#/transporte" class="experience-item">
+    <div class="experience-icon icon-transport"></div>
+    <span class="experience-label">Transporte</span>
+</a>
+                <a href="#/alojamiento" class="experience-item">
+    <div class="experience-icon icon-lodging"></div>
+    <span class="experience-label">Alojamiento</span>
+</a>
+                <a href="#" class="experience-item">
+                    <div class="experience-icon icon-camera"></div>
+                    <span class="experience-label">Cámara & Fotografía</span>
+                </a>
+                <a href="#" class="experience-item">
+                    <div class="experience-icon icon-food"></div>
+                    <span class="experience-label">Tours</span>
+                </a>
+                <a href="#" class="experience-item">
+                    <div class="experience-icon icon-restaurant"></div>
+                    <span class="experience-label">Alimentación</span>
+                </a>
+                <a href="#" class="experience-item">
+                    <div class="experience-icon icon-souvenirs"></div>
+                    <span class="experience-label">Souvenirs</span>
+                </a>
+               <a href="#/asistencia-medica" class="experience-item">
+    <div class="experience-icon icon-assistance"></div>
+    <span class="experience-label">Asistencia Médica</span>
+</a>
+                <a href="#" class="experience-item">
+                    <div class="experience-icon icon-connectivity"></div>
+                    <span class="experience-label">Conectividad</span>
+                </a>
+            </div>
+        </div>
+
+        <!-- Atractivos -->
+      <div class="section">
+    <div class="section-header">
+        <h2 class="section-title">Acceso Rápido</h2>
+    </div>
+
+    <a href="#/wallet" class="wallet-cta-button">
+        <div class="wallet-cta-icon">
+            💳
+        </div>
+        <div class="wallet-cta-text">
+            <h3>Mi Billetera de Viaje</h3>
+            <p>Documentos, tickets y reservas en un solo lugar.</p>
+        </div>
+        <div class="wallet-cta-arrow">
+            ›
+        </div>
+    </a>
+</div>
+
+        <!-- Recomendaciones -->
+      <div class="section">
+    <h2 class="section-title">Recomendaciones</h2>
+    
+    <div class="recommendation-card">
+        <div class="recommendation-content">
+            <div class="recommendation-title">🎯</div>
+            <div class="recommendation-main">TODO LO QUE DEBES SABER</div>
+            <div class="recommendation-subtitle">Consejos imperdibles</div>
+        </div>
+        <div class="recommendation-arrow">
+            <svg width="20" height="20" fill="white" viewBox="0 0 24 24">
+                <path d="M8.59 16.59L13.17 12 8.59 7.41 10 6l6 6-6 6-1.41-1.41z"/>
+            </svg>
+        </div>
+    </div>
+
+    <div class="recommendations-submenu" id="recommendations-submenu">
+        <div class="tip-card" onclick="window.location.hash='#/recomendaciones'">
+            <div class="tip-icon">👔</div>
+            <div class="tip-content">
+                <h4 class="tip-title">Código de Vestimenta</h4>
+                <p class="tip-description">Conoce el dress code para la celebración.</p>
+            </div>
+        </div>
+        <div class="tip-card" onclick="window.location.hash='#/recomendaciones'">
+            <div class="tip-icon">☀️</div>
+            <div class="tip-content">
+                <h4 class="tip-title">Clima y Equipaje</h4>
+                <p class="tip-description">Qué empacar para tu viaje.</p>
+            </div>
+        </div>
+        <div class="tip-card" onclick="window.location.hash='#/recomendaciones'">
+            <div class="tip-icon">🚗</div>
+            <div class="tip-content">
+                <h4 class="tip-title">Transporte Local</h4>
+                <p class="tip-description">Opciones para moverte en la zona.</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+        <!-- Próximo Partido -->
+        <div class="section">
+            <div class="section-header">
+                <h2 class="section-title">Próximo Partido</h2>
+                <svg class="menu-icon" fill="#333" viewBox="0 0 24 24">
+                    <path d="M3 18h18v-2H3v2zm0-5h18v-2H3v2zm0-7v2h18V6H3z"/>
+                </svg>
+            </div>
+
+            <div class="match-card">
+                <div class="match-countdown">
+                    <div class="countdown-item">
+                        <span class="countdown-value">003</span>
+                        <span class="countdown-label">Días</span>
+                    </div>
+                    <div class="countdown-item">
+                        <span class="countdown-value">22</span>
+                        <span class="countdown-label">Hrs</span>
+                    </div>
+                    <div class="countdown-item">
+                        <span class="countdown-value">29</span>
+                        <span class="countdown-label">Min</span>
+                    </div>
+                    <div class="countdown-item">
+                        <span class="countdown-value">67</span>
+                        <span class="countdown-label">Seg</span>
+                    </div>
+                </div>
+                
+                <div class="match-teams">
+                    <div class="team-flag">🇨🇴</div>
+                    <span class="vs-text">vs</span>
+                    <div class="team-flag">🇧🇷</div>
+                </div>
+                
+                <div class="match-location">
+                    Lugar: Toronto
+                </div>
+            </div>
+        </div>
+
+        <!-- Resultados Mundialistas -->
+        <div class="section">
+            <div class="section-header">
+                <h2 class="section-title">Resultados Mundialistas</h2>
+                <svg class="menu-icon" fill="#333" viewBox="0 0 24 24">
+                    <path d="M3 18h18v-2H3v2zm0-5h18v-2H3v2zm0-7v2h18V6H3z"/>
+                </svg>
+            </div>
+
+            <div class="results-card">
+                <div class="result-item">
+                    <div class="result-team">
+                        <div class="result-flag">🇦🇷</div>
+                        <span>Argentina</span>
+                    </div>
+                    <span class="result-score">2 - 1</span>
+                    <div class="result-team" style="justify-content: flex-end;">
+                        <span>Alemania</span>
+                        <div class="result-flag">🇩🇪</div>
+                    </div>
+                    <span class="result-status">Final</span>
+                </div>
+
+                <div class="result-item">
+                    <div class="result-team">
+                        <div class="result-flag">🇧🇷</div>
+                        <span>Brasil</span>
+                    </div>
+                    <span class="result-score">3 - 2</span>
+                    <div class="result-team" style="justify-content: flex-end;">
+                        <span>Francia</span>
+                        <div class="result-flag">🇫🇷</div>
+                    </div>
+                    <span class="result-status">Jugador destacado: MVP<br>Minuto 32</span>
+                </div>
+
+                <a href="#" class="see-more-link">¿Quieres ver tu resultado favorito? o mira que tan cerca estas.</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bottom Navigation -->
+    <div class="bottom-nav">
+        <a href="#" class="nav-item active">
+            <svg class="nav-icon" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/>
+            </svg>
+            <span class="nav-label">Home</span>
+        </a>
+        <a href="#/my-trip" class="nav-item"> <svg class="nav-icon" fill="currentColor" viewBox="0 0 24 24">
+        <path d="M14 2H6c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V8l-6-6zm4 18H6V4h7v5h5v11z"/>
+    </svg>
+    <span class="nav-label">Mi viaje</span>
+</a>
+        </a>
+        <a href="#/chat" class="nav-item"> <svg class="nav-icon" fill="currentColor" viewBox="0 0 24 24">
+        <path d="M21 6h-2v9H6v2c0 .55.45 1 1 1h11l4 4V7c0-.55-.45-1-1-1zm-4 6V3c0-.55-.45-1-1-1H3c-.55 0-1 .45-1 1v14l4-4h10c.55 0 1-.45 1-1z"/>
+    </svg>
+    <span class="nav-label">Chat</span>
+</a>
+        <a href="#/profile" class="nav-item"> <svg class="nav-icon" fill="currentColor" viewBox="0 0 24 24">
+        <path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/>
+    </svg>
+    <span class="nav-label">Perfil</span>
+</a>
+    </div>
+
+    <script>
+        // Countdown Timer
+        function updateCountdown() {
+            const countdown = document.querySelector('.match-countdown');
+            if (!countdown) return;
+            
+            // Simulación de cuenta regresiva
+            setInterval(() => {
+                const seconds = document.querySelector('.countdown-item:last-child .countdown-value');
+                if (seconds) {
+                    let val = parseInt(seconds.textContent);
+                    val = (val > 0) ? val - 1 : 59;
+                    seconds.textContent = val.toString().padStart(2, '0');
+                }
+            }, 1000);
+        }
+
+        document.addEventListener('DOMContentLoaded', function() {
+            // Animación de carga
+            const elements = document.querySelectorAll('.experience-item, .attraction-card, .match-card, .results-card');
+            elements.forEach((el, index) => {
+                el.style.opacity = '0';
+                el.style.transform = 'translateY(20px)';
+                setTimeout(() => {
+                    el.style.transition = 'all 0.3s ease';
+                    el.style.opacity = '1';
+                    el.style.transform = 'translateY(0)';
+                }, index * 50);
+            });
+
+            // Iniciar countdown
+            updateCountdown();
+
+            // Click en items de experiencia
+            document.querySelectorAll('.experience-item').forEach(item => {
+                item.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    const label = this.querySelector('.experience-label').textContent;
+                    console.log('Navegando a:', label);
+                });
+            });
+
+            // Click en tarjeta de recomendación
+            document.querySelector('.recommendation-card').addEventListener('click', function() {
+                console.log('Abriendo recomendaciones...');
+            });
+
+            // Navegación inferior
+            document.querySelectorAll('.nav-item').forEach(item => {
+                item.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    document.querySelectorAll('.nav-item').forEach(nav => nav.classList.remove('active'));
+                    this.classList.add('active');
+                });
+            });
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,10 @@
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', system-ui, sans-serif;
+  background-color: #f0f2f5; /* Un gris muy suave tipo Facebook/Google */
+  height: 100vh;
+}
+#root {
+  height: 100%;
+}
